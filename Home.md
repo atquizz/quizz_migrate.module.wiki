@@ -10,3 +10,7 @@ Welcome to the quizz_migrate wiki!
 - [ ] Migrate quiz-question relationships
 - [ ] Migrate quiz results
 - [ ] Migrate quiz result answers
+
+### Notes
+
+choice_order.choice_order: comma separated -> serialize()
