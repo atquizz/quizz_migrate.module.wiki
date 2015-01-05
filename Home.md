@@ -1,8 +1,7 @@
 Welcome to the quizz_migrate wiki!
 
 ```bash
-drush sql-drop     -y
-`drush sql-connect` < ../gc_master.sql
+drush -y sql-drop; `drush sql-connect` < ../gc_master.sql
 
 drush en -y quizz_cloze quizz_ddlines quizz_matching quizz_multichoice quizz_pool
 drush en -y quizz_scale quizz_text quizz_truefalse
