@@ -4,8 +4,9 @@ Welcome to the quizz_migrate wiki!
 drush sql-drop     -y
 `drush sql-connect` < ../gc_master.sql
 
-drush en           -y quizz_cloze quizz_ddlines quizz_matching quizz_multichoice quizz_pool quizz_scale quizz_text quizz_truefalse
-drush en           -y migrate migrate_ui quizz quizz_question quizz_migrate
+drush en -y quizz_cloze quizz_ddlines quizz_matching quizz_multichoice quizz_pool
+drush en -y quizz_scale quizz_text quizz_truefalse
+drush en -y migrate migrate_ui quizz quizz_question quizz_migrate
 
 drush mi quiz
 drush mi quiz_revision
