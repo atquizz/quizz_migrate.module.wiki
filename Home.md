@@ -13,4 +13,5 @@ Welcome to the quizz_migrate wiki!
 
 ### Notes
 
-choice_order.choice_order: comma separated -> serialize()
+- choice_order.choice_order: comma separated -> serialize()
+- Rewrite Scale migrations
