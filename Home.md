@@ -26,5 +26,4 @@ drush mi --group=quiz4x_answer_details
 drush mi --group=quiz4x_settings
 
 drush ms
-drush uli
 ```
